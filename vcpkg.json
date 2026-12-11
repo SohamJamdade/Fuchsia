@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "fuchsia-ide",
+  "version-semver": "0.1.0",
+  "description": "Native, cross-platform, AI-native IDE",
+  "dependencies": [
+    "sdl3",
+    {
+      "name": "imgui",
+      "features": [
+        "sdl3-binding",
+        "opengl3-binding",
+        "docking-experimental",
+        "freetype"
+      ]
+    },
+    "nlohmann-json",
+    "spdlog",
+    "sqlite3",
+    "gtest"
+  ]
+}
