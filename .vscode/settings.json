@@ -1,0 +1,15 @@
+{
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/debug/compile_commands.json",
+    "C_Cpp.default.cppStandard": "c++20",
+    "C_Cpp.default.compilerPath": "/usr/bin/clang++",
+    "C_Cpp.default.intelliSenseMode": "macos-clang-arm64",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/build/debug/vcpkg_installed/arm64-osx/include",
+        "${workspaceFolder}/build/debug/vcpkg_installed/arm64-osx/include/**"
+    ],
+    "C_Cpp.intelliSenseEngine": "default",
+    "C_Cpp.clang_format_style": "file",
+    "clangd.enabled": false,
+    "clangd.arguments": []
+}

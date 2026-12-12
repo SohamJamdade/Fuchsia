@@ -15,17 +15,7 @@
       "displayName": "Debug (Ninja + vcpkg)",
       "inherits": "default",
       "cacheVariables": {
-        "CMAKE_BUILD_TYPE": "Debug",
-        "FUCHSIA_BUILD_TESTS": "ON"
-      }
-    },
-    {
-      "name": "release",
-      "displayName": "Release (Ninja + vcpkg)",
-      "inherits": "default",
-      "cacheVariables": {
-        "CMAKE_BUILD_TYPE": "Release",
-        "FUCHSIA_BUILD_TESTS": "ON"
+        "CMAKE_BUILD_TYPE": "Debug"
       }
     }
   ],
@@ -33,10 +23,6 @@
     {
       "name": "debug",
       "configurePreset": "debug"
-    },
-    {
-      "name": "release",
-      "configurePreset": "release"
     }
   ]
 }

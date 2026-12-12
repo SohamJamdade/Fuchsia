@@ -865,4 +865,3 @@ for rel_path, content in files.items():
     print(f"Wrote {rel_path}")
 
 print(f"Successfully generated {len(files)} files.")
-PYEOF

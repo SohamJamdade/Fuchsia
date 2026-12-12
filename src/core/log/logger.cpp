@@ -5,7 +5,8 @@
 #include <spdlog/sinks/rotating_file_sink.h>
 #include <spdlog/sinks/stdout_color_sinks.h>
 
-namespace fuchsia::log {
+namespace fuchsia {
+namespace log {
 
 namespace {
 std::mutex g_log_mutex;
@@ -13,7 +14,7 @@ std::shared_ptr<spdlog::logger> g_logger;
 std::shared_ptr<spdlog::sinks::ringbuffer_sink_mt> g_ring_sink;
 } // namespace
 
-void Logger::init(const std::filesystem::path& log_dir, size_t ring_buffer_lines) {
+void Logger::init(const std::filesystem::path& log_dir, std::size_t ring_buffer_lines) {
     std::lock_guard lock(g_log_mutex);
     if (g_logger) {
         return;
@@ -59,7 +60,7 @@ std::shared_ptr<spdlog::logger> Logger::get() {
     return g_logger;
 }
 
-std::vector<std::string> Logger::recent_entries(size_t limit) {
+std::vector<std::string> Logger::recent_entries(std::size_t limit) {
     std::lock_guard lock(g_log_mutex);
     if (!g_ring_sink) {
         return {};
@@ -67,4 +68,5 @@ std::vector<std::string> Logger::recent_entries(size_t limit) {
     return g_ring_sink->last_formatted(limit);
 }
 
-} // namespace fuchsia::log
+} // namespace log
+} // namespace fuchsia
